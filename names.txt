@@ -3,3 +3,5 @@ How do we know what change has been made in the project that are not currently s
 Untracked files - Changes that are not in the history of the project.
 
 So, we add the untracked files to the staging layer so that the changes can be saved further to the history of the project.
+
+Git and GitHub
